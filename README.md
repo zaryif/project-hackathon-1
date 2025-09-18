@@ -1,20 +1,71 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Project Hackathon 1
 
-# Run and deploy your AI Studio app
+Welcome to **Project Hackathon 1**!  
+This repository contains everything you need to run and develop a modern TypeScript-based web application. The project is designed for hackathons, rapid prototyping, and learning purposes.
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/drive/16LdzmGenGPIW3O_0SKCjs2bHiIWlqNA-
+## Features
 
-## Run Locally
+- Built with **TypeScript** for strong typing and scalability.
+- Uses **JavaScript** and **HTML** for interactive and responsive UIs.
+- Easily customizable for various hackathon themes or prototypes.
 
-**Prerequisites:**  Node.js
+---
 
+## Getting Started
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) (recommended LTS version)
+
+### Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/zaryif/project-hackathon-1.git
+   cd project-hackathon-1
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Configure Environment Variables:**
+   - Create a `.env.local` file in the root directory.
+   - Add any required API keys or configuration variables as needed.
+
+4. **Run the app locally:**
+   ```bash
+   npm run dev
+   ```
+
+---
+
+## Project Structure
+
+- `src/` – Main source code (TypeScript, JavaScript)
+- `public/` – Static assets and HTML files
+- `.env.local` – Environment variables (not committed)
+- `README.md` – Project overview and instructions
+
+---
+
+## Contributing
+
+Pull requests are welcome!  
+Feel free to open issues or suggest features.
+
+---
+
+## License
+
+This project is licensed under the MIT License.
+
+---
+
+## Contact
+
+Created by [zaryif](https://github.com/zaryif)  
+For questions or suggestions, open an issue or reach out via GitHub.
