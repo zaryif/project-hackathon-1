@@ -1,6 +1,6 @@
-# Project Hackathon 1
+# Project Poramorshok AI
 
-Welcome to **Project Hackathon 1**!  
+Welcome
 This repository contains everything you need to run and develop a modern TypeScript-based web application. The project is designed for hackathons, rapid prototyping, and learning purposes.
 
 ---
