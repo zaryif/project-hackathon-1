@@ -13,6 +13,7 @@ import DietPlanner from "./components/DietPlanner";
 import ExercisePlanner from "./components/ExercisePlanner";
 import HealthWallet from "./components/HealthWallet";
 import Settings from "./components/Settings";
+import Nearby from "./components/Nearby";
 import LoginSignup from "./components/LoginSignup";
 import FunFact from "./components/FunFact";
 import useScroll from "./hooks/useScroll";
@@ -173,6 +174,8 @@ const App: React.FC = () => {
 						onNavigateToLogin={() => setActiveView("login")}
 					/>
 				);
+			case "nearby":
+				return <Nearby key="nearby" />;
 			case "login":
 				return (
 					<LoginSignup key="login" onBack={() => setActiveView("chatbot")} />
